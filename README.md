@@ -71,30 +71,8 @@ Redact all customer PII (FirstName, LastName, Email). Only keep CustomerID and C
 <img width="1890" height="912" alt="image" src="https://github.com/user-attachments/assets/783881cd-5bc4-4768-a5f3-16c520571507" />
 
 ## PIPELINE REPO
-retail-data-pipeline/
-│
-├── config/
-│   └── data.yml                 # DB & table config (RDS details, file paths, etc.)
-│
-├── db_conn/
-│   ├── conn.py                   # Connect to RDS
-│   ├── create_table.py           # Create RDS tables (customers, products, sales)
-│   ├── insert_data.py            # Insert data into tables (from local CSV)
-│   └── show_tables.py            # Show tables & schema in RDS
-│
-├── data/
-│   ├── customers.csv             # Local raw data (customers)
-│   ├── products.csv              # Local raw data (products)
-│   └── sales.csv                 # Local raw data (sales)
-│
-├── main/
-│   ├── create_crawler_and_job.py # Creates Glue crawler + ETL job
-│   ├── glue_etl_script.py        # Glue PySpark script for ETL transform
-│   └── README.md                 # Docs about running Glue jobs
-│
-├── .gitignore
-├── requirements.txt              # Python dependencies (PyMySQL, boto3, pandas, pyyaml, etc.)
-└── README.md                     # Project overview, setup steps
+<img width="1478" height="970" alt="image" src="https://github.com/user-attachments/assets/68b93ca4-8e90-43e5-8901-b6df019cc2ba" />
+
 
 
 
