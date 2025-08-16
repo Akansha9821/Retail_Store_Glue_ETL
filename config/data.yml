@@ -1,0 +1,17 @@
+rds:
+  host: database-test.cxmcuomu2j8i.us-west-2.rds.amazonaws.com
+  port: 3306
+  database: retaildb
+  user: admin
+  password: t8RWp53Fb#
+
+tables:
+  customers:
+    name: customers
+    s3_path: s3://product-sale-csv/customers.csv
+  products:
+    name: products
+    s3_path: s3://product-sale-csv/products.csv
+  sales:
+    name: sales
+    s3_path: s3://product-sale-csv/sales.csv

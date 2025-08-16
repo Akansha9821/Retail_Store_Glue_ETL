@@ -1,0 +1,16 @@
+CustomerID,FirstName,LastName,Email,City
+1,John,Smith,john.smith@example.com,New York
+2,Jane,Johnson,jane.johnson@example.com,Los Angeles
+3,Alex,Williams,alex.williams@example.com,New York
+4,Sara,Brown,sara.brown@example.com,Phoenix
+5,Michael,Jones,michael.jones@example.com,Houston
+6,Emily,Garcia,emily.garcia@example.com,New York
+7,David,Miller,david.miller@example.com,Los Angeles
+8,Laura,Davis,laura.davis@example.com,Chicago
+9,Chris,Rodriguez,chris.rodriguez@example.com,Houston
+10,Anna,Martinez,anna.martinez@example.com,New York
+11,Robert,Hernandez,robert.hernandez@example.com,New York
+12,Olivia,Lopez,olivia.lopez@example.com,Houston
+13,Daniel,Gonzalez,daniel.gonzalez@example.com,New York
+14,Sophia,Wilson,sophia.wilson@example.com,Phoenix
+15,James,Anderson,james.anderson@example.com,New York
